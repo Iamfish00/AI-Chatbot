@@ -1,0 +1,26 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# Can be rebuilt from data/raw
+data/processed/*
+!data/processed/README.md
+
+# System and editor files
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/
